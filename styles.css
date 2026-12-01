@@ -176,3 +176,47 @@ body {
   color: var(--bg);
   background-color: var(--fg);
 }
+
+.projects-page {
+  flex: 1;
+  width: 100%;
+  max-width: 720px;
+  padding: 4rem 0;
+}
+
+.project-list {
+  margin-top: 3rem;
+}
+
+.project {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--fg);
+}
+
+.project-title {
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.project-title a {
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.project-title a:hover {
+  color: var(--bg);
+  background-color: var(--fg);
+}
+
+.project-description {
+  max-width: 600px;
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.8;
+}
+
+@media (min-width: 640px) {
+  .project-description {
+    font-size: 1rem;
+  }
+}
